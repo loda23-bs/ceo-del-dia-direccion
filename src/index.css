@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --animate-entrar: entrar .45s cubic-bezier(.2,.9,.3,1.2) both;
+  --animate-subir: subir .9s cubic-bezier(.2,.9,.3,1) both;
+  --animate-latir: latir 1s ease-in-out infinite;
+  --animate-flotar: flotar 3s ease-in-out infinite;
+  --animate-brillo: brillo 2.2s linear infinite;
+}
+
+@keyframes entrar { from { opacity: 0; transform: translateY(18px) scale(.96) } to { opacity: 1; transform: none } }
+@keyframes subir { from { transform: scaleY(0); opacity: .3 } to { transform: scaleY(1); opacity: 1 } }
+@keyframes latir { 0%,100% { transform: scale(1) } 50% { transform: scale(1.08) } }
+@keyframes flotar { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+@keyframes brillo { from { background-position: 0% 50% } to { background-position: 200% 50% } }
+
+html { background-color: #120b30; }
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  color: #fff;
+  font-size: 16px;
+  background: radial-gradient(1200px 700px at 10% -10%, #6d28d9 0%, transparent 60%),
+              radial-gradient(1000px 700px at 110% 10%, #1d4ed8 0%, transparent 55%),
+              linear-gradient(160deg, #1e1047 0%, #120b30 55%, #0b1638 100%);
+  background-color: #120b30;
+  background-repeat: no-repeat;
+  background-size: 100% 100vh;
+  -webkit-tap-highlight-color: transparent;
+}
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+input, select, textarea { font-size: 16px; }
+
+@utility tarjeta { @apply rounded-3xl bg-white/10 backdrop-blur border border-white/15 shadow-xl; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 min-h-14 font-extrabold text-lg transition active:scale-95; }
+@utility btn-primario { @apply btn bg-gradient-to-r from-fuchsia-500 to-violet-600 hover:brightness-110 shadow-lg shadow-fuchsia-900/40; }
+@utility btn-sec { @apply btn bg-white/15 hover:bg-white/25 border border-white/20; }
+@utility btn-peligro { @apply btn bg-rose-600 hover:bg-rose-500; }
+@utility btn-chico { @apply inline-flex items-center justify-center gap-1 rounded-xl px-3 min-h-10 font-bold text-sm bg-white/15 hover:bg-white/25 border border-white/15 transition active:scale-95; }
+@utility campo { @apply w-full rounded-2xl bg-white text-slate-900 px-4 min-h-14 text-lg font-semibold outline-none ring-violet-400 focus:ring-4; }
+@utility etiqueta { @apply block text-sm font-bold text-violet-200 mb-1; }
+.titulo-juego { background: linear-gradient(90deg, #f0abfc, #a5b4fc, #67e8f9, #f0abfc); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: brillo 6s linear infinite; }
+
+@media print {
+  body { background: #fff !important; color: #111 !important; }
+  .no-print { display: none !important; }
+  .tarjeta { background: #fff !important; border-color: #ddd !important; box-shadow: none !important; color: #111 !important; }
+  .print-oscuro { color: #111 !important; }
+}

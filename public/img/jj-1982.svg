@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#334155"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="460" y="140" width="280" height="440" rx="40" fill="#f8fafc"/><rect x="480" y="90" width="240" height="80" rx="14" fill="#dc2626"/>
+<rect x="470" y="165" width="260" height="30" fill="#cbd5e1"/><path d="M470 180 L730 180" stroke="#94a3b8" stroke-width="4" stroke-dasharray="14 8"/>
+<rect x="480" y="260" width="240" height="200" rx="10" fill="#fee2e2"/><text x="600" y="330" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#991b1b">Analgésico</text>
+<text x="600" y="375" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#7f1d1d">tabletas recubiertas</text>
+<g transform="translate(830,180)"><path d="M60 0 L120 25 L120 85 Q120 140 60 170 Q0 140 0 85 L0 25 Z" fill="#16a34a"/><path d="M30 85 L52 108 L92 60" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+<text x="890" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#fff">Sello de seguridad</text>
+<text x="60" y="90" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#fff">Johnson &amp; Johnson</text><text x="60" y="134" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#fff" opacity=".85">1982 · empaque a prueba de manipulación</text>
+</svg>
