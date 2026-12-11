@@ -56,7 +56,7 @@ cp .env.example .env      # pon VITE_SUPABASE_URL y VITE_SUPABASE_ANON_KEY
 npm run dev
 ```
 
-1. **Base de datos:** aplica `supabase/migrations/0001_esquema.sql` en el SQL Editor de Supabase y luego `supabase/seed.sql`.
+1. **Base de datos:** aplica en el SQL Editor de Supabase, en orden, `supabase/migrations/0001_esquema.sql`, `supabase/migrations/0002_endurecer.sql` y luego `supabase/seed.sql`.
 2. **Secrets del repositorio** (Settings → Secrets and variables → Actions): `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` (la llave pública *anon*). **Nunca** subas la *service role key*.
 3. **GitHub Pages:** Settings → Pages → Source: **GitHub Actions**. Cada `push` a `main` publica.
 
